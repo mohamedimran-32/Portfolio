@@ -118,6 +118,16 @@ header nav a {
     position: relative;
 }
 
+/* Make intro layout use flex so avatar and content don't overlap */
+#intro .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding-top: 50px;
+    box-sizing: border-box;
+}
+
 .des p {
     padding: 5px;
     line-height: 1em;
@@ -131,32 +141,36 @@ header nav a {
 
 #intro .avatar {
     text-align: right;
-}
-
-.avatar img {
-    margin-left: 0px;
-    margin-right: 50px;
-    height: 500px;
-    width: 400px;
+    flex: 0 0 420px;
 }
 
 #intro .avatar .box {
     overflow: hidden;
     margin-top: 50px;
-    width: 400px;
-    height: 400px;
+    width: 100%;
+    max-width: 420px;
+    aspect-ratio: 1 / 1;
     display: inline-block;
     border-radius: 50%;
     box-shadow: 0 10px 40px rgba(255, 255, 255, 0.644);
 }
 
+#intro .avatar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 #intro .content {
-    position: absolute;
-    top: 50%;
-    left: 50px;
-    transform: translateY(-50%);
-    width: 500px;
-    max-width: 80%;
+    position: relative;
+    transform: none;
+    top: auto;
+    left: auto;
+    width: auto;
+    flex: 1 1 auto;
+    max-width: 65%;
+    padding: 10px 0;
 }
 
 #intro .content .name,
@@ -171,6 +185,7 @@ header nav a {
     background-image: linear-gradient(to right, #ace445, #4cca3e);
     display: inline-block;
     -webkit-text-fill-color: transparent;
+    background-clip: text;
     -webkit-background-clip: text;
 }
 
@@ -221,7 +236,7 @@ header nav a {
     font-size: 8em;
     position: absolute;
     top: -30px;
-    right: 5px;
+    right: 200px;
     color: #293b4c;
 }
 
@@ -739,8 +754,21 @@ header nav a {
 @media screen and (max-width: 991px) {
 
     /* ipad, tablets */
-    #intro .avatar img {
-        transform: translateX(200px);
+    /* Stack intro vertically on narrower tablets and reduce avatar size */
+    #intro .container {
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+    }
+
+    #intro .avatar .box {
+        max-width: 320px;
+        margin-top: 20px;
+    }
+
+    #intro .content {
+        max-width: 100%;
+        padding: 10px 20px;
     }
 
 }
@@ -754,12 +782,21 @@ header nav a {
         margin: 10px;
     }
 
+    /* Ensure avatar scales and content remains readable on small phones */
+    #intro .avatar .box {
+        max-width: 260px;
+        margin-top: 15px;
+    }
+
     #intro .avatar img {
         transform: none;
     }
 
     #intro .content {
-        left: 20px;
+        left: auto;
+        max-width: 100%;
+        padding: 10px 16px;
+        text-align: left;
     }
 
     #intro .content .name {
@@ -859,6 +896,7 @@ header nav a {
     font-size: 0.8em;
     display: inline-block;
     background: var(--gradient-bg);
+    background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
