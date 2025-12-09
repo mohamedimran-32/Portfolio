@@ -12,13 +12,6 @@ A modern, responsive personal portfolio website showcasing Mohamed Imran's skill
 - **Dark Mode Toggle**: Switch between light and dark themes
 - **Responsive Design**: Optimized for all devices and screen sizes
 
-## Tech Stack
-
-- HTML5
-- CSS3
-- JavaScript
-- Font Awesome Icons
-
 ## Projects Featured
 
 1. **Job Portal & Internship Finder** - Full-Stack application with user profiles, job search, and employer management
@@ -26,22 +19,6 @@ A modern, responsive personal portfolio website showcasing Mohamed Imran's skill
 3. **To-Do App** - Task management application built with Django
 4. **Piano Game** - Interactive musical game with keyboard controls
 5. **Weather App** - Real-time weather information display
-
-## Setup
-
-1. Clone the repository
-2. Open `index.html` in your browser
-3. No build process required - pure HTML/CSS/JS
-
-## Structure
-
-```
-├── index.html          # Main HTML file
-├── css/
-│   └── style.css      # Stylesheet
-├── images/            # Project screenshots and profile picture
-└── README.md          # Project documentation
-```
 
 ## Contact
 
