@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio.com</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a data-tab="intro">Intro</a>
+        <a data-tab="techstack">Tech Stack</a>
+        <a data-tab="project">Project</a>
+        <a data-tab="resume">Resume</a>
+        <a data-tab="contact">Contact</a>
+        <button id="darkModeToggle" aria-label="Toggle dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </nav>
+    </header>
+    <div class="tab" id="intro">
+      <div class="container">
+        <div class="avatar">
+          <div class="box">
+            <img src="images/Mohamed Imran ppf.png" />
+          </div>
+        </div>
+        <div class="content">
+          <div class="name">Mohamed Imran</div>
+          <div class="job">
+            <div class="gradientText">
+              <div
+                class="animated-job"
+                data-job1="{FullStack..}"
+                data-job2="{Developer}"
+              ></div>
+            </div>
+          </div>
+          <div class="des">
+            <p>
+              Hey! I’m Mohamed Imran — a developer who loves turning ideas into
+              clean, functional, and modern web experiences. I started my
+              journey with simple HTML pages and slowly moved into the exciting
+              world of Python, JavaScript, Django, and React, and I’ve been
+              hooked ever since. I enjoy learning something new every
+              day—whether it’s a new frontend trick, or building a backend API
+              that actually works the first time! My goal? To grow into a
+              skilled Full-Stack Developer who can build fast, user-friendly
+              applications from scratch. When I’m not coding, I’m probably
+              experimenting with new UI designs, improving my logic skills, or
+              exploring something cool in tech. I believe in progress, not
+              perfection—and I love seeing my projects get better with every
+              line of code.
+            </p>
+            <a class="text-gradient" data-tab="techstack">See my Tech Stack</a>
+          </div>
+          <i class="fa-solid fa-quote-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab" id="techstack">
+      <div class="container">
+        <h2 class="section-title">Tech Stack</h2>
+        <div class="tech-grid">
+          <div class="tech-card">
+            <i class="fa-brands fa-html5"></i>
+            <span>HTML</span>
+          </div>
+          <div class="tech-card">
+            <i class="fa-brands fa-css3-alt"></i>
+            <span>CSS</span>
+          </div>
+          <div class="tech-card">
+            <i class="fa-brands fa-js"></i>
+            <span>JavaScript</span>
+          </div>
+          <div class="tech-card">
+            <i class="fa-brands fa-react"></i>
+            <span>React JS</span>
+          </div>
+          <div class="tech-card">
+            <i class="fa-brands fa-python"></i>
+            <span>Python</span>
+          </div>
+          <div class="tech-card">
+            <i class="fa-brands fa-django"></i>
+            <span>Django</span>
+          </div>
+          <div class="tech-card">
+            <i class="fa-solid fa-database"></i>
+            <span>MySQL</span>
+          </div>
+          <div class="tech-card">
+            <i class="fa-brands fa-git-alt"></i>
+            <span>Git</span>
+          </div>
+          <div class="tech-card">
+            <i class="fa-brands fa-github"></i>
+            <span>GitHub</span>
+          </div>
+          <div class="tech-card">
+            <i class="fa-solid fa-code"></i>
+            <span>VS Code</span>
+          </div>
+          <div class="tech-card">
+            <i class="fa-solid fa-book"></i>
+            <span>Jupyter</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tab" id="project">
+      <div class="container">
+        <div class="list">
+          <div class="item">
+            <a
+              href="https://github.com/mohamedimran-32/JobPortal-FullStack.git"
+              target="_blank"
+            >
+              <img src="images/Job portal.png" />
+            </a>
+            <div class="index">#1</div>
+            <div class="name">Job Portal & Internship Finder</div>
+            <div class="des">
+              A fully functional Job Portal & Internship Finder where users can
+              create profiles, search and apply for jobs, while employers can
+              post and manage job listings. Built with a clean UI, secure
+              authentication, and efficient backend logic for smooth job
+              matching. The platform ensures a responsive design and seamless
+              user experience across devices.
+            </div>
+            <div class="author">
+              <div class="job">Full-Stack</div>
+            </div>
+          </div>
+          <div class="item">
+            <a
+              href="https://github.com/mohamedimran-32/JobPortal-FullStack.git"
+              target="_blank"
+            >
+              <img src="images/ARM Grand palace.png" />
+            </a>
+            <div class="index">#2</div>
+            <div class="name">ARM Grand Palace</div>
+            <div class="des">
+              A complete Hotel Management Website that allows users to browse
+              rooms, check availability, and make online bookings with a smooth
+              and responsive interface. The system includes secure
+              authentication, room management, and booking management features
+              for admins. Designed with a clean UI and optimized workflow for a
+              seamless user experience.
+            </div>
+            <div class="author">
+              <div class="job">Front-End</div>
+            </div>
+          </div>
+          <div class="item">
+            <a
+              href="https://github.com/mohamedimran-32/django-todo-app.git"
+              target="_blank"
+            >
+              <img src="images/ToDo App.png" />
+            </a>
+            <div class="index">#3</div>
+            <div class="name">To-Do App</div>
+            <div class="des">
+              A simple and efficient To-Do application that allows users to add,
+              edit, delete, and mark tasks as completed with a clean,
+              user-friendly interface. Built with responsive design and smooth
+              interactions to help users manage daily tasks easily. The app
+              focuses on simplicity, productivity, and a seamless user
+              experience.
+            </div>
+            <div class="author">
+              <div class="job">Back-End Django</div>
+            </div>
+          </div>
+          <div class="item">
+            <a
+              href="https://github.com/mohamedimran-32/piano-frontend.git"
+              target="_blank"
+            >
+              <img src="images/Paino-game.png" />
+            </a>
+            <div class="index">#4</div>
+            <div class="name">Paino-game</div>
+            <div class="des">
+              A fun and interactive Piano Game where users can play musical
+              notes using their keyboard or on-screen keys. Built with smooth
+              animations, responsive design, and real-time sound effects for an
+              engaging experience. The project focuses on creativity, user
+              interaction, and clean front-end logic.
+            </div>
+            <div class="author">
+                <div class="job">HTML, CSS, JavaScript</div>
+            </div>
+          </div>
+
+          <div class="item">
+            <a
+              href="https://github.com/mohamedimran-32/JobPortal-FullStack.git"
+              target="_blank">
+              <img src="images/Weather app.png" />
+            </a>
+            <div class="index">#5</div>
+            <div class="name">Weather App</div>
+            <div class="des">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel,
+              sint? Amet minus similique officiis enim impedit unde cumque id
+              corrupti!
+            </div>
+            <div class="author">
+              <div class="job">Front-End</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab" id="resume">
+      <div class="container">
+        <h2 class="section-title">View Resume</h2>
+        <div class="resume-options">
+          <div class="resume-card">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Frontend Developer</h3>
+            <p>HTML, CSS, JavaScript, React JS</p>
+            <a href="resumes/Mohamed Imran- 2025.pdf" class="download-btn" target="_blank">
+              <i class="fa-solid fa-eye"></i> View Frontend Resume
+            </a>
+          </div>
+          <div class="resume-card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Full-Stack Developer</h3>
+            <p>React, Django, Python, JavaScript</p>
+            <a href="resumes/Mohamed Imran- 2025.pdf" class="download-btn" target="_blank">
+              <i class="fa-solid fa-eye"></i> View Full-Stack Resume
+            </a>
+          </div>
+          <div class="resume-card">
+            <i class="fa-solid fa-server"></i>
+            <h3>Backend Developer</h3>
+            <p>Python, Django, MySQL, APIs</p>
+            <a href="resumes/Mohamed Imran- 2025.pdf" class="download-btn" target="_blank">
+              <i class="fa-solid fa-eye"></i> View Backend Resume
+            </a>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="tab" id="contact">
+      <div class="container">
+        <div class="content">
+          <div class="thank text-gradient">Thank you!</div>
+          <div class="des">
+            Thank you for taking the time to view my portfolio. I truly
+            appreciate your interest in my work and skills. I’m excited about
+            new opportunities and look forward to contributing my knowledge and
+            creativity to meaningful projects.
+            <br /><br />
+          </div>
+          <div class="social-links">
+            <a href="mailto:mohamed.imran30.dev@gmail.com" class="social-card email-card">
+              <i class="fa-regular fa-envelope"></i>
+              <div class="social-info">
+                <h4>Email</h4>
+                <p>mohamed.imran30.dev@gmail.com</p>
+              </div>
+            </a>
+            <a href="https://github.com/mohamedimran-32" target="_blank" class="social-card github-card">
+              <i class="fa-brands fa-github"></i>
+              <div class="social-info">
+                <h4>GitHub</h4>
+                <p>@mohamedimran-32</p>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/mohamed-imran-2766812b8/" target="_blank" class="social-card linkedin-card">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <div class="social-info">
+                <h4>LinkedIn</h4>
+                <p>Mohamed Imran</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
